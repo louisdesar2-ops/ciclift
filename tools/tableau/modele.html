@@ -91,10 +91,12 @@ var DATA = /*DATA*/null;
 
   var LABELS = {
     interet: { title: "Intérêt", order: ["oui", "non"], names: { oui: "Oui, ça m'intéresse", non: "Pas pour moi" } },
-    prix: { title: "Prix accepté pour ranger un vélo", order: ["moins-150", "150-250", "250-400", "plus-400"], names: { "moins-150": "Moins de 150 €", "150-250": "150 à 250 €", "250-400": "250 à 400 €", "plus-400": "Plus de 400 €" } },
-    version: { title: "Version préférée", order: ["verticale", "horizontale", "les-deux", "ne-sait-pas"], names: { verticale: "Verticale", horizontale: "Horizontale", "les-deux": "Les deux", "ne-sait-pas": "Ne sait pas" } },
+    prix: { title: "Prix accepté pour ranger un vélo (ancienne question)", order: ["moins-150", "150-250", "250-400", "plus-400"], names: { "moins-150": "Moins de 150 €", "150-250": "150 à 250 €", "250-400": "250 à 400 €", "plus-400": "Plus de 400 €" } },
+    version: { title: "Version préférée (ancienne question)", order: ["verticale", "horizontale", "les-deux", "ne-sait-pas"], names: { verticale: "Verticale", horizontale: "Horizontale", "les-deux": "Les deux", "ne-sait-pas": "Ne sait pas" } },
     hauteur: { title: "Hauteur sous plafond", order: ["< 2,10 m", "2,10 à 2,49 m", "2,50 à 2,99 m", "3,00 à 3,49 m", "3,50 m et plus", "Ne sait pas"], names: {} },
-    nombre: { title: "Nombre de vélos à ranger", order: ["1", "2", "3", "4-plus"], names: { "4-plus": "4 ou plus" } },
+    nombre: { title: "Nombre de vélos à ranger", order: ["1", "2", "3", "4-6", "plus-de-6", "4-plus"], names: { "4-6": "4 à 6", "plus-de-6": "Plus de 6", "4-plus": "4 ou plus (ancienne question)" } },
+    tarif: { title: "Prix de lancement (399 € le kit)", order: ["correct", "un-peu-cher", "trop-cher", "ne-sait-pas"], names: { correct: "Correct", "un-peu-cher": "Un peu cher", "trop-cher": "Trop cher", "ne-sait-pas": "Ne sait pas" } },
+    jumelage: { title: "Intérêt pour le jumelage", order: ["velos", "kayak-skis", "non", "ne-sait-pas"], names: { velos: "Oui, plusieurs vélos sur une barre", "kayak-skis": "Oui, kayak, skis, coffre de toit…", non: "Non", "ne-sait-pas": "Ne sait pas" } },
     lieu: { title: "Lieu de rangement", order: ["garage", "cave", "local", "appartement", "abri"], names: { garage: "Garage", cave: "Cave ou cellier", local: "Local vélo / parking", appartement: "Appartement", abri: "Abri de jardin" } },
     type: { title: "Vélo principal", order: ["vae", "vtt", "route", "ville"], names: { vae: "Électrique (VAE)", vtt: "VTT", route: "Route", ville: "Ville / loisir" } }
   };

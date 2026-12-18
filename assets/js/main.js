@@ -285,8 +285,8 @@
     // Téléphone : moins de roues, moins de poussière et résolution limitée pour rester fluide
     var dpr = Math.min(window.devicePixelRatio || 1, touch ? 1 : 1.5);
     var W = 0, H = 0, wheels = [], dust = [], mouse = null, mx = 0, my = 0, last = 0;
-    var GREEN = "34, 197, 139", BLUE = "56, 189, 248", WHITE = "230, 245, 255";
-    var COLORS = ["110, 231, 183", "125, 211, 252", WHITE];
+    var GREEN = "200, 255, 60", BLUE = "42, 212, 255", WHITE = "230, 245, 255";
+    var COLORS = ["228, 255, 154", "140, 232, 255", WHITE];
 
     function resize() {
       var newW = window.innerWidth, newH = window.innerHeight;
